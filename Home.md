@@ -2,7 +2,7 @@
 
 Variante A
 ```
-2020-21/
+2020/
   noss-schaefer.md
   noss-schaefer/
     bild1.jpg
@@ -11,7 +11,7 @@ Variante A
 
 Variante B
 ```
-2020-21/
+2020/
   noss-schaefer.md
   noss-schaefer-bild1.jpg
   noss-schaefer-bild2.jpg
@@ -19,7 +19,7 @@ Variante B
 
 Variante C
 ```
-2020-21/
+2020/
   noss-schaefer/
     index.md
     bild1.jpg
